@@ -36,7 +36,7 @@ def create_quota():
                 source = "doc"
             elif i > 21 and i <= 27:
                 layer = "anomaly"
-                source = "doc"
+                source = "hard"
             else:
                 layer = "ood"
                 source = "hard"
@@ -44,5 +44,5 @@ def create_quota():
 
 
 if __name__ == "__main__":
-    # main()
-    create_quota()
+    main()
+    # create_quota()
