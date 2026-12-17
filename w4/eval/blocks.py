@@ -15,5 +15,34 @@ def main():
                 tsv_write.writerow([block_id, filepath])
 
 
+def create_quota():
+    path = "/Users/davidocean/github_repo/fde_sanbox/w4/eval/quota.tsv"
+    with open(path, mode="w", newline="", encoding="utf-8") as f:
+        tsv_write = csv.writer(f, delimiter="\t")
+        for i in range(31):
+            if i == 0:
+                tsv_write.writerow(["qid", "layer", "source"])
+                continue
+
+            qid = "q" + (("0" + str(i)) if i < 10 else str(i))
+            layer = ""
+            source = ""
+            if i <= 15:
+
+                layer = "normal"
+                source = "doc"
+            elif i > 15 and i <= 21:
+                layer = "boundary"
+                source = "doc"
+            elif i > 21 and i <= 27:
+                layer = "anomaly"
+                source = "doc"
+            else:
+                layer = "ood"
+                source = "hard"
+            tsv_write.writerow([qid, layer, source])
+
+
 if __name__ == "__main__":
-    main()
+    # main()
+    create_quota()
