@@ -7,7 +7,7 @@ wheels/
 *.egg-info
 *.jsonl
 .vscode/
-
+!w4/eval/golden_set*.jsonl
 # Virtual environments
 .venv
 
