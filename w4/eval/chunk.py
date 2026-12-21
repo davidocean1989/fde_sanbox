@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT.parent / "data"
 VER_FILE = ROOT / "chunk_ver.tsv"
 CHUNK_VER = "cv2_fixed"
-HEAD_RE = re.compile(r"^##\s")
+HEAD_RE = re.compile(r"^##\s")#其实匹配的是二级标题，cv1_heading 版本按二级标题分节
 LIMIT_RE = re.compile(r"块上限\s*(\d+)\s*行")
 
 
@@ -37,7 +37,7 @@ def sections_of(lines, limit, ver):
     """按版本分支切分；返回 (start, end, heading)，0-based 左闭右开。"""
     if ver == "cv2_fixed":
         return [(s, min(s + limit, len(lines)), "")
-                for s in range(0, len(lines), limit)]
+                for s in range(0, len(lines), limit)]# 返回的是每个块的 (start, end, heading) 元组列表
     if ver == "cv1_heading":
         heads = [i for i, l in enumerate(lines) if HEAD_RE.match(l)]
         bounds = (heads if heads else [0]) + [len(lines)]
