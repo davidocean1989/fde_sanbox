@@ -8,6 +8,7 @@ wheels/
 *.jsonl
 .vscode/
 !w4/eval/golden_set*.jsonl
+!w5/*.jsonl
 # Virtual environments
 .venv
 
