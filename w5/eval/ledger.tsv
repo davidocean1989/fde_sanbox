@@ -1,0 +1,3 @@
+chunk_ver	n	n_filled	recall@5	mrr@5	ndcg@5	recall@5_filled	mrr@5_filled	ndcg@5_filled	query_mode	run_tag	trace_id
+cv1_heading	60	45	0.6000	0.5283	0.5463	0.8000	0.7044	0.7284	bm25_char12_k5	20261221_a	—
+cv2_fixed	60	45	0.6833	0.6431	0.6532	0.9111	0.8574	0.8709	bm25_char12_k5	20261221_a	—

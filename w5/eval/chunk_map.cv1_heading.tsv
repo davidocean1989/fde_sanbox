@@ -1,0 +1,422 @@
+new_block_id	doc	start_line	end_line	heading
+cv1_heading__01_国内动漫圈Top5排名__01	01_国内动漫圈Top5排名	31	34	数据来源与推导逻辑
+cv1_heading__01_国内动漫圈Top5排名__02	01_国内动漫圈Top5排名	35	53	一、核心数据来源
+cv1_heading__01_国内动漫圈Top5排名__03	01_国内动漫圈Top5排名	54	62	二、我的推导逻辑（关键在这里）
+cv1_heading__01_国内动漫圈Top5排名__04	01_国内动漫圈Top5排名	63	69	三、诚实的局限性说明
+cv1_heading__02_六大圈子粉丝画像与消费品类__01	02_六大圈子粉丝画像与消费品类	9	19	一、六大圈子粉丝画像对比
+cv1_heading__02_六大圈子粉丝画像与消费品类__02	02_六大圈子粉丝画像与消费品类	20	36	二、各圈子长期消费的产品分类
+cv1_heading__03_泛二次元Top15榜单与消费结构__01	03_泛二次元Top15榜单与消费结构	9	30	泛二次元热度 Top 15（人气 × 消费意愿综合）
+cv1_heading__03_泛二次元Top15榜单与消费结构__02	03_泛二次元Top15榜单与消费结构	31	52	消费品类结构对比表
+cv1_heading__03_泛二次元Top15榜单与消费结构__03	03_泛二次元Top15榜单与消费结构	53	60	从这张表能读出的几个规律
+cv1_heading__04_谷圈行话术语表__01	04_谷圈行话术语表	9	14	先说“谷子”
+cv1_heading__04_谷圈行话术语表__02	04_谷圈行话术语表	15	23	国谷 vs 日谷
+cv1_heading__04_谷圈行话术语表__03	04_谷圈行话术语表	24	33	一个重要的行业拐点
+cv1_heading__05_同人周边变现形态分级__01	05_同人周边变现形态分级	9	16	一、为什么排球/咒回/蓝锁的同人生态特别肥沃
+cv1_heading__05_同人周边变现形态分级__02	05_同人周边变现形态分级	17	29	二、同人产品形态的“受欢迎程度”分层
+cv1_heading__05_同人周边变现形态分级__03	05_同人周边变现形态分级	30	36	三、能不能受欢迎，取决于这几个条件
+cv1_heading__05_同人周边变现形态分级__04	05_同人周边变现形态分级	37	44	四、两个必须泼的冷水
+cv1_heading__06_同人谷两条冷水__01	06_同人谷两条冷水	7	10	版权灰色地带
+cv1_heading__06_同人谷两条冷水__02	06_同人谷两条冷水	11	16	IP 热度有半衰期，同人市场跟着一起跌
+cv1_heading__06_同人谷两条冷水__03	06_同人谷两条冷水	17	26	CP 术语对照（影日 / 五夏 / 凪玲）
+cv1_heading__06_同人谷两条冷水__04	06_同人谷两条冷水	27	34	三部作品的“完结进度”（截至 2026 年 9 月）
+cv1_heading__06_同人谷两条冷水__05	06_同人谷两条冷水	35	41	对“同人周边生意”的含义
+cv1_heading__07_原神璃月系IP选型__01	07_原神璃月系IP选型	9	19	一、先拆解你的产品是什么“物种”
+cv1_heading__07_原神璃月系IP选型__02	07_原神璃月系IP选型	20	30	二、候选圈子匹配度对比
+cv1_heading__07_原神璃月系IP选型__03	07_原神璃月系IP选型	31	41	三、原神胜出的三个决定性理由
+cv1_heading__07_原神璃月系IP选型__04	07_原神璃月系IP选型	42	52	四、落地建议
+cv1_heading__07_原神璃月系IP选型__05	07_原神璃月系IP选型	53	56	璃月角色烙画适配度（图鉴说明）
+cv1_heading__07_原神璃月系IP选型__06	07_原神璃月系IP选型	57	72	看图之后的几个要点
+cv1_heading__08_烙画与针刺双路线定位__01	08_烙画与针刺双路线定位	7	22	一、为什么我说针刺是加分项
+cv1_heading__08_烙画与针刺双路线定位__02	08_烙画与针刺双路线定位	23	28	二、但针刺不能取代烙画，有三个硬伤
+cv1_heading__08_烙画与针刺双路线定位__03	08_烙画与针刺双路线定位	29	39	三、最优解：烙针结合 + 双轨结构
+cv1_heading__08_烙画与针刺双路线定位__04	08_烙画与针刺双路线定位	40	49	四、加了针刺之后，IP 优先级要重排
+cv1_heading__08_烙画与针刺双路线定位__05	08_烙画与针刺双路线定位	50	53	五、版权和之前完全一样
+cv1_heading__08_烙画与针刺双路线定位__06	08_烙画与针刺双路线定位	54	61	六、两个必须提醒的风险
+cv1_heading__09_售卖平台与饭圈冷启动__01	09_售卖平台与饭圈冷启动	11	23	一、四层各自干什么
+cv1_heading__09_售卖平台与饭圈冷启动__02	09_售卖平台与饭圈冷启动	24	29	二、饭圈里的三条铁律
+cv1_heading__09_售卖平台与饭圈冷启动__03	09_售卖平台与饭圈冷启动	30	35	"三、高单价手作必须走""委托制"""
+cv1_heading__09_售卖平台与饭圈冷启动__04	09_售卖平台与饭圈冷启动	36	41	四、90 天冷启动
+cv1_heading__09_售卖平台与饭圈冷启动__05	09_售卖平台与饭圈冷启动	42	47	五、一个可能反直觉的建议
+cv1_heading__09_售卖平台与饭圈冷启动__06	09_售卖平台与饭圈冷启动	48	49	产业带现状与品类切割（价格锚定）
+cv1_heading__09_售卖平台与饭圈冷启动__07	09_售卖平台与饭圈冷启动	50	58	"一、先说个好消息：这门生意的""地基""已经打好了"
+cv1_heading__09_售卖平台与饭圈冷启动__08	09_售卖平台与饭圈冷启动	59	68	二、但更重要的一个发现：已经有人在做了，全在右下角
+cv1_heading__09_售卖平台与饭圈冷启动__09	09_售卖平台与饭圈冷启动	69	85	三、这恰恰是你该切进去的位置
+cv1_heading__09_售卖平台与饭圈冷启动__10	09_售卖平台与饭圈冷启动	86	95	四、必须提前防的一个坑：价格锚定
+cv1_heading__09_售卖平台与饭圈冷启动__11	09_售卖平台与饭圈冷启动	96	109	五、可以马上去蹭的产业资源
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__01	Claude-自建转发链路-架构-用法与封号应对	12	20	架构
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__02	Claude-自建转发链路-架构-用法与封号应对	21	24	IP 健康判据
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__03	Claude-自建转发链路-架构-用法与封号应对	25	28	账号与计费
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__04	Claude-自建转发链路-架构-用法与封号应对	29	35	客户端用法
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__05	Claude-自建转发链路-架构-用法与封号应对	36	39	Cherry Studio 坑位
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__06	Claude-自建转发链路-架构-用法与封号应对	40	43	多模态实测
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__07	Claude-自建转发链路-架构-用法与封号应对	44	47	使用纪律（观察期）
+cv1_heading__Claude-自建转发链路-架构-用法与封号应对__08	Claude-自建转发链路-架构-用法与封号应对	48	50	背景要点
+cv1_heading__CloudflareAPIToken失效排查__01	CloudflareAPIToken失效排查	7	9	一句话检索句
+cv1_heading__CloudflareAPIToken失效排查__02	CloudflareAPIToken失效排查	10	12	结论
+cv1_heading__CloudflareAPIToken失效排查__03	CloudflareAPIToken失效排查	13	34	依据与数据
+cv1_heading__CloudflareAPIToken失效排查__04	CloudflareAPIToken失效排查	35	39	适用边界
+cv1_heading__CloudflarePages部署-wrangler__01	CloudflarePages部署-wrangler	7	9	一句话检索句
+cv1_heading__CloudflarePages部署-wrangler__02	CloudflarePages部署-wrangler	10	12	结论
+cv1_heading__CloudflarePages部署-wrangler__03	CloudflarePages部署-wrangler	13	37	依据与数据
+cv1_heading__CloudflarePages部署-wrangler__04	CloudflarePages部署-wrangler	38	42	适用边界
+cv1_heading__Excel汇总表行号错位排查__01	Excel汇总表行号错位排查	9	11	一句话检索句
+cv1_heading__Excel汇总表行号错位排查__02	Excel汇总表行号错位排查	12	14	结论
+cv1_heading__Excel汇总表行号错位排查__03	Excel汇总表行号错位排查	15	42	依据与数据
+cv1_heading__Excel汇总表行号错位排查__04	Excel汇总表行号错位排查	43	47	适用边界
+cv1_heading__FDE-Agent01-60行循环四个决策__01	FDE-Agent01-60行循环四个决策	8	10	一句话
+cv1_heading__FDE-Agent01-60行循环四个决策__02	FDE-Agent01-60行循环四个决策	11	13	本质
+cv1_heading__FDE-Agent01-60行循环四个决策__03	FDE-Agent01-60行循环四个决策	14	19	四个设计决策（每个都是面试题）
+cv1_heading__FDE-Agent01-60行循环四个决策__04	FDE-Agent01-60行循环四个决策	20	22	错误信息要对模型友好
+cv1_heading__FDE-Agent01-60行循环四个决策__05	FDE-Agent01-60行循环四个决策	23	25	验收（关卡 A / W3 末）
+cv1_heading__FDE-Agent01-60行循环四个决策__06	FDE-Agent01-60行循环四个决策	26	27	出处
+cv1_heading__FDE-Agent02-工具设计五原则__01	FDE-Agent02-工具设计五原则	8	10	一句话
+cv1_heading__FDE-Agent02-工具设计五原则__02	FDE-Agent02-工具设计五原则	11	19	五原则
+cv1_heading__FDE-Agent02-工具设计五原则__03	FDE-Agent02-工具设计五原则	20	24	描述的标准结构
+cv1_heading__FDE-Agent02-工具设计五原则__04	FDE-Agent02-工具设计五原则	25	27	反直觉结论
+cv1_heading__FDE-Agent02-工具设计五原则__05	FDE-Agent02-工具设计五原则	28	29	出处
+cv1_heading__FDE-Agent03-何时不该用Agent__01	FDE-Agent03-何时不该用Agent	8	10	一句话
+cv1_heading__FDE-Agent03-何时不该用Agent__02	FDE-Agent03-何时不该用Agent	11	19	决策表
+cv1_heading__FDE-Agent03-何时不该用Agent__03	FDE-Agent03-何时不该用Agent	20	22	面试提示
+cv1_heading__FDE-Agent03-何时不该用Agent__04	FDE-Agent03-何时不该用Agent	23	24	出处
+cv1_heading__FDE-D1-判据卡-选型-验收与边界工具箱__01	FDE-D1-判据卡-选型-验收与边界工具箱	12	16	JP-01  选方法的判据（客户说「我们想上 AI」时的第一反应）
+cv1_heading__FDE-D1-判据卡-选型-验收与边界工具箱__02	FDE-D1-判据卡-选型-验收与边界工具箱	17	23	JP-02  生成式的验收判据（决定项目能不能验收）
+cv1_heading__FDE-D1-判据卡-选型-验收与边界工具箱__03	FDE-D1-判据卡-选型-验收与边界工具箱	24	28	JP-03  成本归属判据：训练贵在厂商，推理贵在你
+cv1_heading__FDE-D1-判据卡-选型-验收与边界工具箱__04	FDE-D1-判据卡-选型-验收与边界工具箱	29	39	JP-04  六条边界 → 六种工程手段（方案设计的主要工具箱）
+cv1_heading__FDE-D1-判据卡-选型-验收与边界工具箱__05	FDE-D1-判据卡-选型-验收与边界工具箱	40	44	JP-05  数据流向判据（回答「会不会被学走」的前置判断）
+cv1_heading__FDE-D1-客户话术卡-AI-基础__01	FDE-D1-客户话术卡-AI-基础	12	17	Q1  客户：「我们的数据传给你们，会不会被模型学走？」
+cv1_heading__FDE-D1-客户话术卡-AI-基础__02	FDE-D1-客户话术卡-AI-基础	18	22	Q2  客户：「我们以前上过风控模型，那跟大模型是一回事吗？」
+cv1_heading__FDE-D1-客户话术卡-AI-基础__03	FDE-D1-客户话术卡-AI-基础	23	26	Q3  客户：「为什么大模型会把 3.14 × 2.7 算错？」
+cv1_heading__FDE-D1-客户话术卡-AI-基础__04	FDE-D1-客户话术卡-AI-基础	27	30	Q4  客户：「开源模型免费，为什么还要花钱用你们的？」（最难也最像真实面试题）
+cv1_heading__FDE-D1-客户话术卡-AI-基础__05	FDE-D1-客户话术卡-AI-基础	31	36	Q5  客户：「我们想上 AI」（含糊需求，需要自己先拆）
+cv1_heading__FDE-D1-概念卡-AI-基础__01	FDE-D1-概念卡-AI-基础	12	15	KP-01  AI / 机器学习 / 深度学习 / 大模型 是包含关系
+cv1_heading__FDE-D1-概念卡-AI-基础__02	FDE-D1-概念卡-AI-基础	16	20	KP-02  让 AI 干活有三种做法，不是只有大模型
+cv1_heading__FDE-D1-概念卡-AI-基础__03	FDE-D1-概念卡-AI-基础	21	24	KP-03  训练 vs 推理：两个必须分清的动作
+cv1_heading__FDE-D1-概念卡-AI-基础__04	FDE-D1-概念卡-AI-基础	25	27	KP-04  参数不是「一条条知识」，是分布式编码
+cv1_heading__FDE-D1-概念卡-AI-基础__05	FDE-D1-概念卡-AI-基础	28	32	KP-05  Scaling Law 与涌现：能力主要来自规模
+cv1_heading__FDE-D1-概念卡-AI-基础__06	FDE-D1-概念卡-AI-基础	33	44	KP-06  生成一句话的四步链路（本节最重要）
+cv1_heading__FDE-D1-概念卡-AI-基础__07	FDE-D1-概念卡-AI-基础	45	52	KP-07  一个机制解释四个现象
+cv1_heading__FDE-D1-概念卡-AI-基础__08	FDE-D1-概念卡-AI-基础	53	57	KP-08  判别式 vs 生成式
+cv1_heading__FDE-D1-概念卡-AI-基础__09	FDE-D1-概念卡-AI-基础	58	69	KP-09  术语速查（本节范围）
+cv1_heading__FDE-LLM01-Token成本直觉与TTFT__01	FDE-LLM01-Token成本直觉与TTFT	8	10	一句话
+cv1_heading__FDE-LLM01-Token成本直觉与TTFT__02	FDE-LLM01-Token成本直觉与TTFT	11	19	四条数量级直觉
+cv1_heading__FDE-LLM01-Token成本直觉与TTFT__03	FDE-LLM01-Token成本直觉与TTFT	20	22	由此导出的设计原则
+cv1_heading__FDE-LLM01-Token成本直觉与TTFT__04	FDE-LLM01-Token成本直觉与TTFT	23	24	出处
+cv1_heading__FDE-LLM02-上下文六槽位__01	FDE-LLM02-上下文六槽位	8	10	一句话
+cv1_heading__FDE-LLM02-上下文六槽位__02	FDE-LLM02-上下文六槽位	11	20	六槽位
+cv1_heading__FDE-LLM02-上下文六槽位__03	FDE-LLM02-上下文六槽位	21	23	第 3 槽是幻觉的唯一有效解
+cv1_heading__FDE-LLM02-上下文六槽位__04	FDE-LLM02-上下文六槽位	24	26	prompt 就是代码，要版本化
+cv1_heading__FDE-LLM02-上下文六槽位__05	FDE-LLM02-上下文六槽位	27	28	出处
+cv1_heading__FDE-LLM03-结构化输出与错误回喂__01	FDE-LLM03-结构化输出与错误回喂	8	10	一句话
+cv1_heading__FDE-LLM03-结构化输出与错误回喂__02	FDE-LLM03-结构化输出与错误回喂	11	24	核心技巧：把校验错误喂回去
+cv1_heading__FDE-LLM03-结构化输出与错误回喂__03	FDE-LLM03-结构化输出与错误回喂	25	28	两个配套细节
+cv1_heading__FDE-LLM03-结构化输出与错误回喂__04	FDE-LLM03-结构化输出与错误回喂	29	31	温度
+cv1_heading__FDE-LLM03-结构化输出与错误回喂__05	FDE-LLM03-结构化输出与错误回喂	32	33	出处
+cv1_heading__FDE-LLM04-温度三档与模型分级__01	FDE-LLM04-温度三档与模型分级	8	10	一句话
+cv1_heading__FDE-LLM04-温度三档与模型分级__02	FDE-LLM04-温度三档与模型分级	11	19	温度三档
+cv1_heading__FDE-LLM04-温度三档与模型分级__03	FDE-LLM04-温度三档与模型分级	20	22	模型分级
+cv1_heading__FDE-LLM04-温度三档与模型分级__04	FDE-LLM04-温度三档与模型分级	23	32	流式与降级
+cv1_heading__FDE-LLM04-温度三档与模型分级__05	FDE-LLM04-温度三档与模型分级	33	34	出处
+cv1_heading__FDE-MCP01-三角色三原语__01	FDE-MCP01-三角色三原语	8	10	一句话
+cv1_heading__FDE-MCP01-三角色三原语__02	FDE-MCP01-三角色三原语	11	17	三个角色
+cv1_heading__FDE-MCP01-三角色三原语__03	FDE-MCP01-三角色三原语	18	24	三种能力原语（别混）
+cv1_heading__FDE-MCP01-三角色三原语__04	FDE-MCP01-三角色三原语	25	27	落地
+cv1_heading__FDE-MCP01-三角色三原语__05	FDE-MCP01-三角色三原语	28	30	你的存量优势
+cv1_heading__FDE-MCP01-三角色三原语__06	FDE-MCP01-三角色三原语	31	32	出处
+cv1_heading__FDE-RAG01-五个断点__01	FDE-RAG01-五个断点	8	10	一句话
+cv1_heading__FDE-RAG01-五个断点__02	FDE-RAG01-五个断点	11	19	五个断点
+cv1_heading__FDE-RAG01-五个断点__03	FDE-RAG01-五个断点	20	22	一个残酷的统计事实
+cv1_heading__FDE-RAG01-五个断点__04	FDE-RAG01-五个断点	23	24	出处
+cv1_heading__FDE-RAG02-切分策略__01	FDE-RAG02-切分策略	8	10	一句话
+cv1_heading__FDE-RAG02-切分策略__02	FDE-RAG02-切分策略	11	19	五种策略
+cv1_heading__FDE-RAG02-切分策略__03	FDE-RAG02-切分策略	20	28	那行关键代码
+cv1_heading__FDE-RAG02-切分策略__04	FDE-RAG02-切分策略	29	31	实验纪律
+cv1_heading__FDE-RAG02-切分策略__05	FDE-RAG02-切分策略	32	33	出处
+cv1_heading__FDE-RAG03-混合检索与RRF__01	FDE-RAG03-混合检索与RRF	8	10	一句话
+cv1_heading__FDE-RAG03-混合检索与RRF__02	FDE-RAG03-混合检索与RRF	11	24	标准做法
+cv1_heading__FDE-RAG03-混合检索与RRF__03	FDE-RAG03-混合检索与RRF	25	28	别做的两件事
+cv1_heading__FDE-RAG03-混合检索与RRF__04	FDE-RAG03-混合检索与RRF	29	30	出处
+cv1_heading__FDE-RAG04-rerank与降级__01	FDE-RAG04-rerank与降级	8	10	一句话
+cv1_heading__FDE-RAG04-rerank与降级__02	FDE-RAG04-rerank与降级	11	13	做法
+cv1_heading__FDE-RAG04-rerank与降级__03	FDE-RAG04-rerank与降级	14	26	必须可降级
+cv1_heading__FDE-RAG04-rerank与降级__04	FDE-RAG04-rerank与降级	27	29	量化产出
+cv1_heading__FDE-RAG04-rerank与降级__05	FDE-RAG04-rerank与降级	30	31	出处
+cv1_heading__FDE-RAG05-引用溯源分级__01	FDE-RAG05-引用溯源分级	8	10	一句话
+cv1_heading__FDE-RAG05-引用溯源分级__02	FDE-RAG05-引用溯源分级	11	18	四级
+cv1_heading__FDE-RAG05-引用溯源分级__03	FDE-RAG05-引用溯源分级	19	21	落地顺序
+cv1_heading__FDE-RAG05-引用溯源分级__04	FDE-RAG05-引用溯源分级	22	23	出处
+cv1_heading__FDE-RAG06-时空元数据一等维度__01	FDE-RAG06-时空元数据一等维度	8	10	一句话
+cv1_heading__FDE-RAG06-时空元数据一等维度__02	FDE-RAG06-时空元数据一等维度	11	19	五类元数据
+cv1_heading__FDE-RAG06-时空元数据一等维度__03	FDE-RAG06-时空元数据一等维度	20	22	实现要点（Qdrant）
+cv1_heading__FDE-RAG06-时空元数据一等维度__04	FDE-RAG06-时空元数据一等维度	23	25	这句写进简历
+cv1_heading__FDE-RAG06-时空元数据一等维度__05	FDE-RAG06-时空元数据一等维度	26	27	出处
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__01	FDE-历史-2026-09版12周方案-已废弃	23	30	总目标
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__02	FDE-历史-2026-09版12周方案-已废弃	31	70	阶段一：打地基（第 1~4 周）——考完认证
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__03	FDE-历史-2026-09版12周方案-已废弃	71	82	阶段一：打地基（第 1~4 周）——考完认证
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__04	FDE-历史-2026-09版12周方案-已废弃	83	115	阶段二：攒弹药（第 5~11 周）——做作品集
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__05	FDE-历史-2026-09版12周方案-已废弃	116	129	阶段三：练最难的轮（每周固定 1 小时，第 5 周开始）
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__06	FDE-历史-2026-09版12周方案-已废弃	130	138	每周自检（四条标准，讲得出来才算过）
+cv1_heading__FDE-历史-2026-09版12周方案-已废弃__07	FDE-历史-2026-09版12周方案-已废弃	139	153	进度板（建议贴墙）
+cv1_heading__FDE-工程01-工具链四件套__01	FDE-工程01-工具链四件套	8	10	一句话
+cv1_heading__FDE-工程01-工具链四件套__02	FDE-工程01-工具链四件套	11	19	四件套
+cv1_heading__FDE-工程01-工具链四件套__03	FDE-工程01-工具链四件套	20	28	起项目
+cv1_heading__FDE-工程01-工具链四件套__04	FDE-工程01-工具链四件套	29	34	不要做的事
+cv1_heading__FDE-工程01-工具链四件套__05	FDE-工程01-工具链四件套	35	36	出处
+cv1_heading__FDE-工程02-项目骨架与main铁律__01	FDE-工程02-项目骨架与main铁律	8	10	一句话
+cv1_heading__FDE-工程02-项目骨架与main铁律__02	FDE-工程02-项目骨架与main铁律	11	26	骨架
+cv1_heading__FDE-工程02-项目骨架与main铁律__03	FDE-工程02-项目骨架与main铁律	27	29	main.py 铁律
+cv1_heading__FDE-工程02-项目骨架与main铁律__04	FDE-工程02-项目骨架与main铁律	30	33	两个常被忽略的工程点
+cv1_heading__FDE-工程02-项目骨架与main铁律__05	FDE-工程02-项目骨架与main铁律	34	35	出处
+cv1_heading__FDE-工程03-pydantic边界校验__01	FDE-工程03-pydantic边界校验	8	10	一句话
+cv1_heading__FDE-工程03-pydantic边界校验__02	FDE-工程03-pydantic边界校验	11	15	为什么 Field 约束不能省
+cv1_heading__FDE-工程03-pydantic边界校验__03	FDE-工程03-pydantic边界校验	16	34	典型模型
+cv1_heading__FDE-工程03-pydantic边界校验__04	FDE-工程03-pydantic边界校验	35	37	时空字段要早早埋进模型
+cv1_heading__FDE-工程03-pydantic边界校验__05	FDE-工程03-pydantic边界校验	38	39	出处
+cv1_heading__FDE-工程04-统一错误形状与健康检查分层__01	FDE-工程04-统一错误形状与健康检查分层	8	10	一句话
+cv1_heading__FDE-工程04-统一错误形状与健康检查分层__02	FDE-工程04-统一错误形状与健康检查分层	11	17	统一错误形状
+cv1_heading__FDE-工程04-统一错误形状与健康检查分层__03	FDE-工程04-统一错误形状与健康检查分层	18	25	健康检查分两层
+cv1_heading__FDE-工程04-统一错误形状与健康检查分层__04	FDE-工程04-统一错误形状与健康检查分层	26	30	新手最常犯的三个接口设计错误
+cv1_heading__FDE-工程04-统一错误形状与健康检查分层__05	FDE-工程04-统一错误形状与健康检查分层	31	32	出处
+cv1_heading__FDE-工程05-容器化与配置外置__01	FDE-工程05-容器化与配置外置	8	10	一句话
+cv1_heading__FDE-工程05-容器化与配置外置__02	FDE-工程05-容器化与配置外置	11	17	配置三栏划分
+cv1_heading__FDE-工程05-容器化与配置外置__03	FDE-工程05-容器化与配置外置	18	22	Dockerfile 要点
+cv1_heading__FDE-工程05-容器化与配置外置__04	FDE-工程05-容器化与配置外置	23	26	两个必踩的坑
+cv1_heading__FDE-工程05-容器化与配置外置__05	FDE-工程05-容器化与配置外置	27	29	出场标准（Gate 1 / 关卡 D）
+cv1_heading__FDE-工程05-容器化与配置外置__06	FDE-工程05-容器化与配置外置	30	31	出处
+cv1_heading__FDE-工程06-结构化日志与重试三坑__01	FDE-工程06-结构化日志与重试三坑	8	10	一句话
+cv1_heading__FDE-工程06-结构化日志与重试三坑__02	FDE-工程06-结构化日志与重试三坑	11	16	结构化日志
+cv1_heading__FDE-工程06-结构化日志与重试三坑__03	FDE-工程06-结构化日志与重试三坑	17	23	重试三坑（tenacity）
+cv1_heading__FDE-工程06-结构化日志与重试三坑__04	FDE-工程06-结构化日志与重试三坑	24	25	出处
+cv1_heading__FDE-执行01-两份文档怎么配合用__01	FDE-执行01-两份文档怎么配合用	8	10	一句话
+cv1_heading__FDE-执行01-两份文档怎么配合用__02	FDE-执行01-两份文档怎么配合用	11	17	两份是什么
+cv1_heading__FDE-执行01-两份文档怎么配合用__03	FDE-执行01-两份文档怎么配合用	18	27	融合逻辑（一句话）
+cv1_heading__FDE-执行01-两份文档怎么配合用__04	FDE-执行01-两份文档怎么配合用	28	30	关键提醒
+cv1_heading__FDE-执行01-两份文档怎么配合用__05	FDE-执行01-两份文档怎么配合用	31	32	出处
+cv1_heading__FDE-执行02-12周日程总表__01	FDE-执行02-12周日程总表	8	10	一句话
+cv1_heading__FDE-执行02-12周日程总表__02	FDE-执行02-12周日程总表	11	26	每周主题（融合版口径）
+cv1_heading__FDE-执行02-12周日程总表__03	FDE-执行02-12周日程总表	27	29	周主题骨架来源
+cv1_heading__FDE-执行02-12周日程总表__04	FDE-执行02-12周日程总表	30	31	出处
+cv1_heading__FDE-执行03-关卡体系冲突与采用建议__01	FDE-执行03-关卡体系冲突与采用建议	8	10	一句话
+cv1_heading__FDE-执行03-关卡体系冲突与采用建议__02	FDE-执行03-关卡体系冲突与采用建议	11	24	冲突对照
+cv1_heading__FDE-执行03-关卡体系冲突与采用建议__03	FDE-执行03-关卡体系冲突与采用建议	25	29	判断
+cv1_heading__FDE-执行03-关卡体系冲突与采用建议__04	FDE-执行03-关卡体系冲突与采用建议	30	32	待办
+cv1_heading__FDE-执行03-关卡体系冲突与采用建议__05	FDE-执行03-关卡体系冲突与采用建议	33	34	出处
+cv1_heading__FDE-执行04-每日节奏与开机准备__01	FDE-执行04-每日节奏与开机准备	8	10	一句话
+cv1_heading__FDE-执行04-每日节奏与开机准备__02	FDE-执行04-每日节奏与开机准备	11	23	每日节奏（融合版，含休息日）
+cv1_heading__FDE-执行04-每日节奏与开机准备__03	FDE-执行04-每日节奏与开机准备	24	28	三条纪律（两版共识）
+cv1_heading__FDE-执行04-每日节奏与开机准备__04	FDE-执行04-每日节奏与开机准备	29	39	第 0 天准备（费用与账号）
+cv1_heading__FDE-执行04-每日节奏与开机准备__05	FDE-执行04-每日节奏与开机准备	40	41	出处
+cv1_heading__FDE-求职01-CaseStudy四段__01	FDE-求职01-CaseStudy四段	8	10	一句话
+cv1_heading__FDE-求职01-CaseStudy四段__02	FDE-求职01-CaseStudy四段	11	18	四段
+cv1_heading__FDE-求职01-CaseStudy四段__03	FDE-求职01-CaseStudy四段	19	21	「判断」和「边界」两段是护城河
+cv1_heading__FDE-求职01-CaseStudy四段__04	FDE-求职01-CaseStudy四段	22	24	三个让作品「像真项目」的细节
+cv1_heading__FDE-求职01-CaseStudy四段__05	FDE-求职01-CaseStudy四段	25	26	出处
+cv1_heading__FDE-求职02-简历改写与第一屏__01	FDE-求职02-简历改写与第一屏	8	10	一句话
+cv1_heading__FDE-求职02-简历改写与第一屏__02	FDE-求职02-简历改写与第一屏	11	18	对照改写
+cv1_heading__FDE-求职02-简历改写与第一屏__03	FDE-求职02-简历改写与第一屏	19	23	三条硬纪律
+cv1_heading__FDE-求职02-简历改写与第一屏__04	FDE-求职02-简历改写与第一屏	24	25	出处
+cv1_heading__FDE-求职03-Palantir五步法与20问__01	FDE-求职03-Palantir五步法与20问	8	10	一句话
+cv1_heading__FDE-求职03-Palantir五步法与20问__02	FDE-求职03-Palantir五步法与20问	11	21	五步法（示范话术）
+cv1_heading__FDE-求职03-Palantir五步法与20问__03	FDE-求职03-Palantir五步法与20问	22	33	高频题库（20 问里的关键几条）
+cv1_heading__FDE-求职03-Palantir五步法与20问__04	FDE-求职03-Palantir五步法与20问	34	35	出处
+cv1_heading__FDE-求职04-投递配比与止损__01	FDE-求职04-投递配比与止损	8	10	一句话
+cv1_heading__FDE-求职04-投递配比与止损__02	FDE-求职04-投递配比与止损	11	20	投递配比（20 家）
+cv1_heading__FDE-求职04-投递配比与止损__03	FDE-求职04-投递配比与止损	21	28	归因表
+cv1_heading__FDE-求职04-投递配比与止损__04	FDE-求职04-投递配比与止损	29	31	止损线（很重要）
+cv1_heading__FDE-求职04-投递配比与止损__05	FDE-求职04-投递配比与止损	32	34	财务现实
+cv1_heading__FDE-求职04-投递配比与止损__06	FDE-求职04-投递配比与止损	35	36	出处
+cv1_heading__FDE-认知01-三层能力模型__01	FDE-认知01-三层能力模型	8	10	一句话
+cv1_heading__FDE-认知01-三层能力模型__02	FDE-认知01-三层能力模型	11	18	三层拆解
+cv1_heading__FDE-认知01-三层能力模型__03	FDE-认知01-三层能力模型	19	22	你的存量与缺口
+cv1_heading__FDE-认知01-三层能力模型__04	FDE-认知01-三层能力模型	23	25	心态
+cv1_heading__FDE-认知01-三层能力模型__05	FDE-认知01-三层能力模型	26	27	出处
+cv1_heading__FDE-认知02-真假FDE五个试金石__01	FDE-认知02-真假FDE五个试金石	8	10	一句话
+cv1_heading__FDE-认知02-真假FDE五个试金石__02	FDE-认知02-真假FDE五个试金石	11	20	五问
+cv1_heading__FDE-认知02-真假FDE五个试金石__03	FDE-认知02-真假FDE五个试金石	21	23	第 2、3 条要格外用力
+cv1_heading__FDE-认知02-真假FDE五个试金石__04	FDE-认知02-真假FDE五个试金石	24	25	出处
+cv1_heading__FDE-认知03-GIS能力迁移表__01	FDE-认知03-GIS能力迁移表	8	10	一句话
+cv1_heading__FDE-认知03-GIS能力迁移表__02	FDE-认知03-GIS能力迁移表	11	21	迁移表
+cv1_heading__FDE-认知03-GIS能力迁移表__03	FDE-认知03-GIS能力迁移表	22	23	出处
+cv1_heading__FDE-评测01-评测金字塔__01	FDE-评测01-评测金字塔	8	10	一句话
+cv1_heading__FDE-评测01-评测金字塔__02	FDE-评测01-评测金字塔	11	13	评测的真正价值
+cv1_heading__FDE-评测01-评测金字塔__03	FDE-评测01-评测金字塔	14	20	三层金字塔
+cv1_heading__FDE-评测01-评测金字塔__04	FDE-评测01-评测金字塔	21	23	最常见的错误：只做 L3
+cv1_heading__FDE-评测01-评测金字塔__05	FDE-评测01-评测金字塔	24	25	出处
+cv1_heading__FDE-评测02-检索三指标__01	FDE-评测02-检索三指标	8	16	一句话
+cv1_heading__FDE-评测02-检索三指标__02	FDE-评测02-检索三指标	17	29	实现
+cv1_heading__FDE-评测02-检索三指标__03	FDE-评测02-检索三指标	30	32	基线纪律
+cv1_heading__FDE-评测02-检索三指标__04	FDE-评测02-检索三指标	33	34	出处
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__01	FDE-评测03-生成三指标与拒答刷分	8	10	一句话
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__02	FDE-评测03-生成三指标与拒答刷分	11	18	① Faithfulness（忠实度）—— 最重要
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__03	FDE-评测03-生成三指标与拒答刷分	19	21	② Answer Relevancy（答案相关性）
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__04	FDE-评测03-生成三指标与拒答刷分	22	24	③ Citation Accuracy（引用准确率）
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__05	FDE-评测03-生成三指标与拒答刷分	25	27	陷阱
+cv1_heading__FDE-评测03-生成三指标与拒答刷分__06	FDE-评测03-生成三指标与拒答刷分	28	29	出处
+cv1_heading__FDE-评测04-Judge四偏差与校准__01	FDE-评测04-Judge四偏差与校准	8	10	一句话
+cv1_heading__FDE-评测04-Judge四偏差与校准__02	FDE-评测04-Judge四偏差与校准	11	18	四种偏差
+cv1_heading__FDE-评测04-Judge四偏差与校准__03	FDE-评测04-Judge四偏差与校准	19	21	校准怎么做
+cv1_heading__FDE-评测04-Judge四偏差与校准__04	FDE-评测04-Judge四偏差与校准	22	26	一条实操纪律
+cv1_heading__FDE-评测04-Judge四偏差与校准__05	FDE-评测04-Judge四偏差与校准	27	28	出处
+cv1_heading__FDE-评测05-GoldenSet四分层__01	FDE-评测05-GoldenSet四分层	8	10	一句话
+cv1_heading__FDE-评测05-GoldenSet四分层__02	FDE-评测05-GoldenSet四分层	11	18	四个来源
+cv1_heading__FDE-评测05-GoldenSet四分层__03	FDE-评测05-GoldenSet四分层	19	26	四分层（必须显式设计）
+cv1_heading__FDE-评测05-GoldenSet四分层__04	FDE-评测05-GoldenSet四分层	27	29	为什么异常类一定要占两成
+cv1_heading__FDE-评测05-GoldenSet四分层__05	FDE-评测05-GoldenSet四分层	30	32	标注纪律
+cv1_heading__FDE-评测05-GoldenSet四分层__06	FDE-评测05-GoldenSet四分层	33	34	出处
+cv1_heading__FDE-评测06-eval进CI与报告七节__01	FDE-评测06-eval进CI与报告七节	8	10	一句话
+cv1_heading__FDE-评测06-eval进CI与报告七节__02	FDE-评测06-eval进CI与报告七节	11	19	eval 进 CI
+cv1_heading__FDE-评测06-eval进CI与报告七节__03	FDE-评测06-eval进CI与报告七节	20	30	报告七节（固定结构）
+cv1_heading__FDE-评测06-eval进CI与报告七节__04	FDE-评测06-eval进CI与报告七节	31	33	第 5、7 节是拉开差距的地方
+cv1_heading__FDE-评测06-eval进CI与报告七节__05	FDE-评测06-eval进CI与报告七节	34	35	出处
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__01	FDE-运维01-可观测三件套与trace七字段	8	10	一句话
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__02	FDE-运维01-可观测三件套与trace七字段	11	17	三件套
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__03	FDE-运维01-可观测三件套与trace七字段	18	22	七个必记字段
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__04	FDE-运维01-可观测三件套与trace七字段	23	25	一个高频错误
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__05	FDE-运维01-可观测三件套与trace七字段	26	28	出场标准
+cv1_heading__FDE-运维01-可观测三件套与trace七字段__06	FDE-运维01-可观测三件套与trace七字段	29	30	出处
+cv1_heading__FDE-运维02-八指标与成本六招__01	FDE-运维02-八指标与成本六招	8	21	八个必盯指标
+cv1_heading__FDE-运维02-八指标与成本六招__02	FDE-运维02-八指标与成本六招	22	31	成本优化六招
+cv1_heading__FDE-运维02-八指标与成本六招__03	FDE-运维02-八指标与成本六招	32	33	出处
+cv1_heading__FDE-运维03-三层护栏__01	FDE-运维03-三层护栏	8	10	一句话
+cv1_heading__FDE-运维03-三层护栏__02	FDE-运维03-三层护栏	11	17	三层护栏
+cv1_heading__FDE-运维03-三层护栏__03	FDE-运维03-三层护栏	18	20	为什么结构性隔离才有效
+cv1_heading__FDE-运维03-三层护栏__04	FDE-运维03-三层护栏	21	23	验收
+cv1_heading__FDE-运维03-三层护栏__05	FDE-运维03-三层护栏	24	25	出处
+cv1_heading__FDE-运维04-灰度回滚与交付六件套__01	FDE-运维04-灰度回滚与交付六件套	8	10	一句话
+cv1_heading__FDE-运维04-灰度回滚与交付六件套__02	FDE-运维04-灰度回滚与交付六件套	11	18	灰度路径
+cv1_heading__FDE-运维04-灰度回滚与交付六件套__03	FDE-运维04-灰度回滚与交付六件套	19	28	交付文档六件套
+cv1_heading__FDE-运维04-灰度回滚与交付六件套__04	FDE-运维04-灰度回滚与交付六件套	29	31	一个坑
+cv1_heading__FDE-运维04-灰度回滚与交付六件套__05	FDE-运维04-灰度回滚与交付六件套	32	33	出处
+cv1_heading__FDE能力差距与认证价值判断__01	FDE能力差距与认证价值判断	7	17	一、FDE 需要哪些能力
+cv1_heading__FDE能力差距与认证价值判断__02	FDE能力差距与认证价值判断	18	23	二、怎么达到要求
+cv1_heading__FDE能力差距与认证价值判断__03	FDE能力差距与认证价值判断	24	30	三、腾讯云这个认证的标准（帮你查清了）
+cv1_heading__FDE能力差距与认证价值判断__04	FDE能力差距与认证价值判断	31	39	四、对求职有没有帮助——我的判断
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__01	Hululu-Garden-品牌全景-是什么-域名怎么用	14	26	一、品牌是什么
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__02	Hululu-Garden-品牌全景-是什么-域名怎么用	27	37	二、对外阵地
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__03	Hululu-Garden-品牌全景-是什么-域名怎么用	38	48	三、域名为什么被复用
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__04	Hululu-Garden-品牌全景-是什么-域名怎么用	49	58	四、子域分工（个人基建，与品牌无关）
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__05	Hululu-Garden-品牌全景-是什么-域名怎么用	59	63	五、最容易答错的两件事
+cv1_heading__Hululu-Garden-品牌全景-是什么-域名怎么用__06	Hululu-Garden-品牌全景-是什么-域名怎么用	64	72	六、检索提示（给 AI 用）
+cv1_heading__Hululu-Garden-摆摊账本-场次名录与地址__01	Hululu-Garden-摆摊账本-场次名录与地址	12	36	主表（集市类型 | 地点）
+cv1_heading__Hululu-Garden-摆摊账本-场次名录与地址__02	Hululu-Garden-摆摊账本-场次名录与地址	37	54	场次缩写对照（用于成单代码）
+cv1_heading__Hululu-Garden-摆摊账本-场次名录与地址__03	Hululu-Garden-摆摊账本-场次名录与地址	55	60	三个注意事项
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__01	Hululu-Garden-摆摊账本-数据口径与现状	12	28	一、全期总账
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__02	Hululu-Garden-摆摊账本-数据口径与现状	29	39	二、最近四场
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__03	Hululu-Garden-摆摊账本-数据口径与现状	40	51	三、口径变更历史
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__04	Hululu-Garden-摆摊账本-数据口径与现状	52	62	四、已知问题（未解决）
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__05	Hululu-Garden-摆摊账本-数据口径与现状	63	89	五、经营观察（基于全表实算）
+cv1_heading__Hululu-Garden-摆摊账本-数据口径与现状__06	Hululu-Garden-摆摊账本-数据口径与现状	90	92	六、一句话
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__01	Hululu-Garden-摆摊账本-结构与字段规范	16	30	一、14 张子表分工
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__02	Hululu-Garden-摆摊账本-结构与字段规范	31	46	二、明细表 11 列字段规范
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__03	Hululu-Garden-摆摊账本-结构与字段规范	47	57	三、三类特殊行
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__04	Hululu-Garden-摆摊账本-结构与字段规范	58	67	四、成单合并代码规则
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__05	Hululu-Garden-摆摊账本-结构与字段规范	68	73	五、29 个受控种类词
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__06	Hululu-Garden-摆摊账本-结构与字段规范	74	83	六、录入 SOP
+cv1_heading__Hululu-Garden-摆摊账本-结构与字段规范__07	Hululu-Garden-摆摊账本-结构与字段规范	84	88	检索提示
+cv1_heading__Python-openpyxl生成静态HTML报表__01	Python-openpyxl生成静态HTML报表	9	11	一句话检索句
+cv1_heading__Python-openpyxl生成静态HTML报表__02	Python-openpyxl生成静态HTML报表	12	14	结论
+cv1_heading__Python-openpyxl生成静态HTML报表__03	Python-openpyxl生成静态HTML报表	15	54	依据与数据
+cv1_heading__Python-openpyxl生成静态HTML报表__04	Python-openpyxl生成静态HTML报表	55	65	依据与数据
+cv1_heading__Python-openpyxl生成静态HTML报表__05	Python-openpyxl生成静态HTML报表	66	70	适用边界
+cv1_heading__ZFC足球队财务报表系统__01	ZFC足球队财务报表系统	7	9	一句话检索句
+cv1_heading__ZFC足球队财务报表系统__02	ZFC足球队财务报表系统	10	12	结论
+cv1_heading__ZFC足球队财务报表系统__03	ZFC足球队财务报表系统	13	36	依据与数据
+cv1_heading__ZFC足球队财务报表系统__04	ZFC足球队财务报表系统	37	40	适用边界
+cv1_heading__iPhone-代理客户端配置索引-Karing-与-sing-box-MT__01	iPhone-代理客户端配置索引-Karing-与-sing-box-MT	8	12	结论先行
+cv1_heading__iPhone-代理客户端配置索引-Karing-与-sing-box-MT__02	iPhone-代理客户端配置索引-Karing-与-sing-box-MT	13	22	三篇的标题与检索词
+cv1_heading__iPhone-代理客户端配置索引-Karing-与-sing-box-MT__03	iPhone-代理客户端配置索引-Karing-与-sing-box-MT	23	28	三条必须记住的结论（不含凭据）
+cv1_heading__iPhone-代理客户端配置索引-Karing-与-sing-box-MT__04	iPhone-代理客户端配置索引-Karing-与-sing-box-MT	29	34	参数会不会过期
+cv1_heading__iPhone-代理客户端配置索引-Karing-与-sing-box-MT__05	iPhone-代理客户端配置索引-Karing-与-sing-box-MT	35	39	客户端选择的一句话结论
+cv1_heading__入库被OOM杀掉的排查与解法__01	入库被OOM杀掉的排查与解法	7	9	一句话检索句
+cv1_heading__入库被OOM杀掉的排查与解法__02	入库被OOM杀掉的排查与解法	10	23	结论
+cv1_heading__入库被OOM杀掉的排查与解法__03	入库被OOM杀掉的排查与解法	24	28	依据与数据
+cv1_heading__入库被OOM杀掉的排查与解法__04	入库被OOM杀掉的排查与解法	29	32	适用边界
+cv1_heading__微信平台能力答疑__01	微信平台能力答疑	15	32	"1.1 结论：不是""群""有特权，是那些人**自己授权过**"
+cv1_heading__微信平台能力答疑__02	微信平台能力答疑	33	53	1.2 官方到底回收了什么（时间线）
+cv1_heading__微信平台能力答疑__03	微信平台能力答疑	54	72	1.3 我们项目里的三层设计（重申并纠偏）
+cv1_heading__微信平台能力答疑__04	微信平台能力答疑	73	87	2.1 你要的效果，和小程序的真实边界
+cv1_heading__微信平台能力答疑__05	微信平台能力答疑	88	100	2.2 为什么不能直接拉起高德
+cv1_heading__微信平台能力答疑__06	微信平台能力答疑	101	118	2.3 我们采用的做法（两段式，实际只多一次点击）
+cv1_heading__微信平台能力答疑__07	微信平台能力答疑	119	130	2.4 合规注意（容易漏，导致提审被拒）
+cv1_heading__微信平台能力答疑__08	微信平台能力答疑	131	155	2.5 V2 可选增强（等有备案域名再做）
+cv1_heading__技术选型决策记录__01	技术选型决策记录	7	12	为什么 Dify 必须砍掉
+cv1_heading__技术选型决策记录__02	技术选型决策记录	13	18	推荐栈：把最耗资源的环节外包
+cv1_heading__技术选型决策记录__03	技术选型决策记录	19	26	这里有个坑，我提前处理了
+cv1_heading__技术选型决策记录__04	技术选型决策记录	27	37	交付了什么
+cv1_heading__技术选型决策记录__05	技术选型决策记录	38	52	两个反直觉的提醒
+cv1_heading__新电脑上手三件事__01	新电脑上手三件事	13	18	第一步：看清当前账
+cv1_heading__新电脑上手三件事__02	新电脑上手三件事	19	28	第二步：授权飞书（每台机器一次，之后不用再扫）
+cv1_heading__新电脑上手三件事__03	新电脑上手三件事	29	37	第三步：装令牌保活
+cv1_heading__新电脑上手三件事__04	新电脑上手三件事	38	45	第四步：验证链路
+cv1_heading__新电脑上手三件事__05	新电脑上手三件事	46	55	日常三条命令
+cv1_heading__新电脑上手三件事__06	新电脑上手三件事	56	61	凭据在哪
+cv1_heading__新电脑上手三件事__07	新电脑上手三件事	62	69	常见故障
+cv1_heading__知识库接入与提示词手册__01	知识库接入与提示词手册	10	25	一、两条路径：首次接入 vs 日常使用
+cv1_heading__知识库接入与提示词手册__02	知识库接入与提示词手册	26	64	二、各平台接入形状（照抄即可）
+cv1_heading__知识库接入与提示词手册__03	知识库接入与提示词手册	65	88	三、提示词模板（可直接复制）
+cv1_heading__知识库接入与提示词手册__04	知识库接入与提示词手册	89	95	四、几条硬规矩（写给自己）
+cv1_heading__知识库自助入口与限流口径__01	知识库自助入口与限流口径	5	34	一、入口清单
+cv1_heading__知识库自助入口与限流口径__02	知识库自助入口与限流口径	35	46	二、为什么把密文仓库地址公开挂在首页上
+cv1_heading__知识库自助入口与限流口径__03	知识库自助入口与限流口径	47	86	三、限流口径：按「单人使用画像」设计
+cv1_heading__知识库自助入口与限流口径__04	知识库自助入口与限流口径	87	105	三、限流口径：按「单人使用画像」设计
+cv1_heading__知识库自助入口与限流口径__05	知识库自助入口与限流口径	106	114	四、改造中踩到的坑（都要记住）
+cv1_heading__知识库自助入口与限流口径__06	知识库自助入口与限流口径	115	123	五、验证方式
+cv1_heading__自建RAG库方案__01	自建RAG库方案	12	25	0. 结论速览（先给答案，后面是理由）
+cv1_heading__自建RAG库方案__02	自建RAG库方案	26	38	"1. 最重要的一个设计原则：让 ChatGPT 当大脑，RAG 只当""检索器"""
+cv1_heading__自建RAG库方案__03	自建RAG库方案	39	66	2. 架构总览
+cv1_heading__自建RAG库方案__04	自建RAG库方案	67	95	3. 组件选型
+cv1_heading__自建RAG库方案__05	自建RAG库方案	96	135	4. 云服务器推荐（重点）
+cv1_heading__自建RAG库方案__06	自建RAG库方案	136	142	4. 云服务器推荐（重点）
+cv1_heading__自建RAG库方案__07	自建RAG库方案	143	182	5. 网络安全（重点）
+cv1_heading__自建RAG库方案__08	自建RAG库方案	183	200	5. 网络安全（重点）
+cv1_heading__自建RAG库方案__09	自建RAG库方案	201	240	6. 数据安全与多地备份（重点）
+cv1_heading__自建RAG库方案__10	自建RAG库方案	241	262	6. 数据安全与多地备份（重点）
+cv1_heading__自建RAG库方案__11	自建RAG库方案	263	292	7. 飞书定时同步
+cv1_heading__自建RAG库方案__12	自建RAG库方案	293	309	8. 成本估算（月度）
+cv1_heading__自建RAG库方案__13	自建RAG库方案	310	334	9. 分阶段落地清单
+cv1_heading__自建RAG库方案__14	自建RAG库方案	335	343	10. 需要你拍板的几个点
+cv1_heading__自建RAG库方案__15	自建RAG库方案	344	383	附录 A · MCP Server 最小骨架（Python / FastMCP）
+cv1_heading__自建RAG库方案__16	自建RAG库方案	384	414	附录 A · MCP Server 最小骨架（Python / FastMCP）
+cv1_heading__自建RAG库方案__17	自建RAG库方案	415	454	附录 B · 关键命令速查
+cv1_heading__自建RAG库方案__18	自建RAG库方案	455	455	附录 B · 关键命令速查
+cv1_heading__自建RAG库方案__19	自建RAG库方案	456	466	C.1 已定决策
+cv1_heading__自建RAG库方案__20	自建RAG库方案	467	484	C.2 厂商最终推荐：腾讯云轻量 · 中国香港
+cv1_heading__自建RAG库方案__21	自建RAG库方案	485	503	C.3 个人信息：命名空间隔离方案
+cv1_heading__自建RAG库方案__22	自建RAG库方案	504	543	C.4 AI 对话内容入库（新增，重要）
+cv1_heading__自建RAG库方案__23	自建RAG库方案	544	553	C.4 AI 对话内容入库（新增，重要）
+cv1_heading__自建RAG库方案__24	自建RAG库方案	554	577	C.5 知识库成长路线
+cv1_heading__自建RAG库方案__25	自建RAG库方案	578	590	C.6 更新后的四周清单
+cv1_heading__自建RAG库方案__26	自建RAG库方案	591	602	D.1 为什么 Dify 在 2C4G 上出局
+cv1_heading__自建RAG库方案__27	自建RAG库方案	603	614	D.2 推荐路线
+cv1_heading__自建RAG库方案__28	自建RAG库方案	615	652	D.3 Embedding 走外部 API：这是本方案的核心取舍
+cv1_heading__自建RAG库方案__29	自建RAG库方案	653	669	D.4 必须做的三件事
+cv1_heading__自建RAG库方案__30	自建RAG库方案	670	692	D.5 Qdrant 小内存配置：先别急着开 on_disk
+cv1_heading__自建RAG库方案__31	自建RAG库方案	693	702	D.6 你失去了什么，怎么补
+cv1_heading__自建RAG库方案__32	自建RAG库方案	703	710	D.7 成本与升级路径
+cv1_heading__自建RAG库方案__33	自建RAG库方案	711	737	D.8 已交付文件
+cv1_heading__自建RAG库方案__34	自建RAG库方案	738	748	E.1 先纠正我上一轮的一句话
+cv1_heading__自建RAG库方案__35	自建RAG库方案	749	763	E.2 客观对比
+cv1_heading__自建RAG库方案__36	自建RAG库方案	764	773	E.3 它确实比我强的地方，我不装
+cv1_heading__自建RAG库方案__37	自建RAG库方案	774	787	E.4 真正的分歧点：谁来当大脑
+cv1_heading__自建RAG库方案__38	自建RAG库方案	788	799	E.5 我的判断，以及什么时候该改选它
+cv1_heading__自建RAG库方案__39	自建RAG库方案	800	812	E.6 顺手补掉 A 的两个短板
+cv1_heading__自建RAG库方案__40	自建RAG库方案	813	852	附录 F · 部署实录（2026-09-19 · 腾讯云轻量硅谷 2C4G 实机验证）
+cv1_heading__自建RAG库方案__41	自建RAG库方案	853	858	附录 F · 部署实录（2026-09-19 · 腾讯云轻量硅谷 2C4G 实机验证）
+cv1_heading__自建RAG库方案__42	自建RAG库方案	859	898	附录 G · 切换到 bge-m3 实录（2026-09-19）
+cv1_heading__自建RAG库方案__43	自建RAG库方案	899	919	附录 G · 切换到 bge-m3 实录（2026-09-19）
+cv1_heading__自建RAG库方案__44	自建RAG库方案	920	959	附录 H · 正式隧道上线（2026-09-19 14:02）
+cv1_heading__自建RAG库方案__45	自建RAG库方案	960	987	附录 H · 正式隧道上线（2026-09-19 14:02）
+cv1_heading__自建RAG库方案__46	自建RAG库方案	988	1027	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__自建RAG库方案__47	自建RAG库方案	1028	1067	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__自建RAG库方案__48	自建RAG库方案	1068	1107	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__自建RAG库方案__49	自建RAG库方案	1108	1147	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__自建RAG库方案__50	自建RAG库方案	1148	1187	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__自建RAG库方案__51	自建RAG库方案	1188	1200	附录 I：给公网检索面加访问鉴权（2026-09-19 实录）
+cv1_heading__财务数据快照__01	财务数据快照	13	20	汇总
+cv1_heading__财务数据快照__02	财务数据快照	21	26	分类
+cv1_heading__财务数据快照__03	财务数据快照	27	35	最近收入
+cv1_heading__财务数据快照__04	财务数据快照	36	42	最近支出
+cv1_heading__财务数据快照__05	财务数据快照	43	47	怎么更新
+cv1_heading__足球队活动收款记账规范__01	足球队活动收款记账规范	9	11	一句话检索句
+cv1_heading__足球队活动收款记账规范__02	足球队活动收款记账规范	12	14	结论
+cv1_heading__足球队活动收款记账规范__03	足球队活动收款记账规范	15	40	依据与数据
+cv1_heading__足球队活动收款记账规范__04	足球队活动收款记账规范	41	46	适用边界
